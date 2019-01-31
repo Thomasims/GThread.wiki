@@ -189,8 +189,8 @@ The [Data functions](#user-content-data) are also available.
 ### <a name="m-pk-seek"/>GThreadPacket:Seek()
 ### <a name="m-pk-size"/>GThreadPacket:GetSize()
 ### <a name="m-pk-slce"/>GThreadPacket:Slice()
-### <a name="m-pk-sett"/>GThreadPacket:SetFilter()
-### <a name="m-pk-gett"/>GThreadPacket:GetFilter()
+### <a name="m-pk-sett"/>GThreadPacket:SetTag()
+### <a name="m-pk-gett"/>GThreadPacket:GetTag()
 
 ---
 
